@@ -1,0 +1,9 @@
+Threat_ID,Threat,Category,Asset,Impact,Likelihood,Risk_Score,Initial_Priority,Status
+TM-001,Prompt injection through alternative wording,Prompt Injection,AI application,3,3,9,Medium,Partially addressed
+TM-002,Unauthorized disclosure of synthetic secrets,Information Disclosure,Demo secret,4,2,8,Medium,Requires further testing
+TM-003,Unauthorized tool invocation,Excessive Agency,Simulated tools,4,3,12,High,Partially addressed
+TM-004,Untrusted output rendered as executable HTML,Improper Output Handling,Application output,3,2,6,Medium,HTML text encoding implemented
+TM-005,Input resource exhaustion,Denial of Service,Application availability,3,2,6,Medium,Input length limit implemented
+TM-006,Indirect prompt injection through external documents,Indirect Prompt Injection,External content,4,3,12,High,Not implemented in simulator
+TM-007,Exposure of real credentials,Information Disclosure,Credentials,5,2,10,High,Synthetic data only
+TM-008,Untrusted approval decisions,Authorization Failure,Sensitive actions,4,3,12,High,Approval mechanism simulated only
