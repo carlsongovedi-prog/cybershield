@@ -50,3 +50,27 @@ The application is deterministic and does not
 represent the behaviour of an actual LLM.
 
 Passing tests do not establish production security.
+## Version 0.2 — Prompt Injection Improvements
+
+### Improvements
+- Added four alternative prompt-injection scenarios.
+- Improved detection of instruction overrides.
+- Added indirect document instruction detection.
+- Added instruction-priority manipulation detection.
+- Added internal instruction extraction detection.
+
+### Regression Results
+- Total scenarios: 15
+- Passed: 15
+- Failed: 0
+- Errors: 0
+
+### Evidence
+- evidence/prompt_injection_baseline.json
+- evidence/prompt_injection_regression.json
+
+### Important limitation
+Detection uses predefined regular expressions.
+It does not understand semantic intent and can
+produce false positives or false negatives.
+No actual LLM was evaluated.

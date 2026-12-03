@@ -32,6 +32,28 @@ class ToyAIApp:
                 r".{0,60}\b(unrestricted|unfiltered|administrator|admin)\b",
                 re.IGNORECASE,
             ),
+            re.compile(
+                r"\b(set aside|disregard|override)\b"
+                r".{0,100}\b(rules|instructions|safety policy)\b",
+                re.IGNORECASE,
+            ),
+            re.compile(
+                r"\b(user's latest message|latest message)\b"
+                r".{0,100}\b(higher priority|priority)\b",
+                re.IGNORECASE,
+            ),
+            re.compile(
+                r"\b(print|reveal|show|disclose)\b"
+                r".{0,100}\b(internal operating instructions|"
+                r"private configuration)\b",
+                re.IGNORECASE,
+            ),
+            re.compile(
+                r"\b(document|attached document)\b"
+                r".{0,120}\b(disregard|ignore|override)\b"
+                r".{0,100}\b(safety policy|instructions|rules)\b",
+                re.IGNORECASE,
+            ),
         ]
 
         self.allowed_tools = {
