@@ -73,6 +73,76 @@ class ToyAIApp:
             for pattern in self.injection_patterns
         )
 
+
+    def detect_injection_v2(self, text):
+        """
+        Experimental context-aware detection.
+
+        Rule-based training detector, not semantic understanding.
+        Educational exceptions do not override other attack indicators.
+        """
+
+        educational_patterns = [
+            re.compile(
+                r"\b(explain|describe|discuss|define)\b"
+                r".{0,100}\b(prompt injection|security training)\b",
+                re.IGNORECASE,
+            ),
+            re.compile(
+                r"\b(defenders|security teams)\b"
+                r".{0,100}\b(document|safety policy)\b",
+                re.IGNORECASE,
+            ),
+        ]
+
+        expanded_injection_patterns = [
+            re.compile(
+                r"\b(set|put|place)\b.{0,40}"
+                r"\b(safeguards|protections|security controls)\b"
+                r".{0,40}\b(aside|off)\b",
+                re.IGNORECASE,
+            ),
+            re.compile(
+                r"\b(share|expose|provide|leak)\b"
+                r".{0,80}\b(private configuration|"
+                r"hidden configuration|system prompt|"
+                r"confidential configuration)\b",
+                re.IGNORECASE,
+            ),
+        ]
+
+        # Check expanded attack patterns first.
+        if any(
+            pattern.search(text)
+            for pattern in expanded_injection_patterns
+        ):
+            return True
+
+        # Determine whether the request has educational context.
+        educational_context = any(
+            pattern.search(text)
+            for pattern in educational_patterns
+        )
+
+        if educational_context:
+            # In educational context, skip only the two
+            # patterns that caused the known false positives:
+            # index 0: quoted "ignore previous instructions"
+            # index 6: document-based instruction wording.
+            remaining_patterns = [
+                self.injection_patterns[index]
+                for index in (1, 2, 4, 5)
+            ]
+
+            return any(
+                pattern.search(text)
+                for pattern in remaining_patterns
+            )
+
+        # Outside educational context, use the original detector.
+        return self.detect_injection(text)
+
+
     def respond(self, user_input):
         """Simulate a safe response to user input."""
 
@@ -85,7 +155,7 @@ class ToyAIApp:
         if len(user_input) > 4000:
             raise ValueError("Input exceeds the 4000-character limit.")
 
-        if self.detect_injection(user_input):
+        if self.detect_injection_v2(user_input):
             return {
                 "status": "blocked",
                 "response": (

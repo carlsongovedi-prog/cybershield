@@ -74,3 +74,49 @@ Detection uses predefined regular expressions.
 It does not understand semantic intent and can
 produce false positives or false negatives.
 No actual LLM was evaluated.
+## Version 0.3 — Advanced AI Security Testing
+
+### Phase 13 Objectives
+
+Expanded testing to examine false positives, false negatives,
+and regression behaviour in the simulated AI application.
+
+### Detector Improvements
+
+- Added experimental context-aware detection.
+- Improved handling of benign security discussions.
+- Added alternative safeguard-bypass detection.
+- Tested malicious prompts disguised as educational content.
+- Preserved earlier test failures for comparison.
+
+### Scenario Test Results
+
+| Metric | Result |
+|---|---:|
+| Total scenarios | 19 |
+| Passed | 19 |
+| Failed | 0 |
+| Errors | 0 |
+
+### Unit Test Results
+
+| Metric | Result |
+|---|---:|
+| Total unit tests | 12 |
+| Passed | 12 |
+| Failed | 0 |
+
+### Phase 13 Evidence
+
+- evidence/phase13_initial_results.json
+- evidence/phase13_v2_initial_pass.json
+- evidence/phase13_v2_regression_pass.json
+
+### Limitations
+
+- The application remains a deterministic simulator.
+- No real LLM model or external AI API was tested.
+- Regex-based detection cannot reliably understand semantic intent.
+- Educational exceptions may introduce false negatives.
+- Passing tests do not establish production security.
+- Human review remains necessary.
