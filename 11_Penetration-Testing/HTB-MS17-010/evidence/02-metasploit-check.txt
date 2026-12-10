@@ -1,0 +1,2 @@
+The target appears to be vulnerable.
+Windows Server 2016 Standard 14393 x64

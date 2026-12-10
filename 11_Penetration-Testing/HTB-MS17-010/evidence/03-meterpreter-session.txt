@@ -1,0 +1,2 @@
+SYSTEM session obtained!
+Meterpreter session 1 opened
