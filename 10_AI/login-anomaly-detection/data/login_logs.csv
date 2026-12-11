@@ -1,0 +1,10 @@
+username,login_time,failed_attempts,location,device,status
+alice,08:00,0,Kampala,Laptop-A,success
+alice,09:15,0,Kampala,Laptop-A,success
+alice,02:30,0,Kampala,Laptop-A,success
+brian,10:00,6,Kampala,Desktop-B,failed
+brian,10:30,0,Kampala,Desktop-B,success
+carol,14:00,0,Entebbe,Phone-C,success
+carol,15:00,0,Kampala,Phone-C,success
+david,23:45,0,Kampala,Laptop-D,success
+david,09:00,0,Kampala,Laptop-D,success

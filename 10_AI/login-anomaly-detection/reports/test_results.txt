@@ -1,0 +1,26 @@
+test_combined_anomalies (test_login_anomaly.TestLoginAnomalyDetection.test_combined_anomalies) ... ok
+test_device_normalization (test_login_anomaly.TestLoginAnomalyDetection.test_device_normalization) ... ok
+test_high_risk_login (test_login_anomaly.TestLoginAnomalyDetection.test_high_risk_login) ... ok
+test_known_device (test_login_anomaly.TestLoginAnomalyDetection.test_known_device) ... ok
+test_known_location (test_login_anomaly.TestLoginAnomalyDetection.test_known_location) ... ok
+test_location_normalization (test_login_anomaly.TestLoginAnomalyDetection.test_location_normalization) ... ok
+test_low_failed_attempts (test_login_anomaly.TestLoginAnomalyDetection.test_low_failed_attempts) ... ok
+test_low_risk_login (test_login_anomaly.TestLoginAnomalyDetection.test_low_risk_login) ... ok
+test_medium_risk_login (test_login_anomaly.TestLoginAnomalyDetection.test_medium_risk_login) ... ok
+test_multiple_failed_attempts (test_login_anomaly.TestLoginAnomalyDetection.test_multiple_failed_attempts) ... ok
+test_new_device (test_login_anomaly.TestLoginAnomalyDetection.test_new_device) ... ok
+test_new_location (test_login_anomaly.TestLoginAnomalyDetection.test_new_location) ... ok
+test_normal_login_time (test_login_anomaly.TestLoginAnomalyDetection.test_normal_login_time) ... ok
+test_unusual_login_time (test_login_anomaly.TestLoginAnomalyDetection.test_unusual_login_time) ... ok
+test_username_normalization (test_login_anomaly.TestLoginAnomalyDetection.test_username_normalization) ... ok
+test_duplicate_alerts_are_suppressed (test_time_window.TestTimeWindowDetection.test_duplicate_alerts_are_suppressed) ... ok
+test_failures_outside_window_no_alert (test_time_window.TestTimeWindowDetection.test_failures_outside_window_no_alert) ... ok
+test_five_failures_within_window (test_time_window.TestTimeWindowDetection.test_five_failures_within_window) ... ok
+test_four_failures_no_alert (test_time_window.TestTimeWindowDetection.test_four_failures_no_alert) ... ok
+test_new_burst_generates_new_alert (test_time_window.TestTimeWindowDetection.test_new_burst_generates_new_alert) ... ok
+test_users_are_analysed_independently (test_time_window.TestTimeWindowDetection.test_users_are_analysed_independently) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.015s
+
+OK
