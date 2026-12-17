@@ -1,0 +1,15 @@
+test_accept_negative_boundary (test_app.SecureAPITests.test_accept_negative_boundary) ... ok
+test_accept_positive_boundary (test_app.SecureAPITests.test_accept_positive_boundary) ... ok
+test_health_endpoint (test_app.SecureAPITests.test_health_endpoint) ... ok
+test_reject_boolean (test_app.SecureAPITests.test_reject_boolean) ... ok
+test_reject_infinity (test_app.SecureAPITests.test_reject_infinity) ... ok
+test_reject_nan (test_app.SecureAPITests.test_reject_nan) ... ok
+test_reject_negative_value_below_limit (test_app.SecureAPITests.test_reject_negative_value_below_limit) ... ok
+test_reject_text (test_app.SecureAPITests.test_reject_text) ... ok
+test_reject_value_above_limit (test_app.SecureAPITests.test_reject_value_above_limit) ... ok
+test_valid_number (test_app.SecureAPITests.test_valid_number) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.043s
+
+OK

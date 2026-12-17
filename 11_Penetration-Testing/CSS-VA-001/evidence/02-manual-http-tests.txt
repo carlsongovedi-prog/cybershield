@@ -1,0 +1,59 @@
+CYBERSHIELD SECURITY SOLUTIONS
+VULNERABILITY ASSESSMENT — MANUAL HTTP TESTS
+
+Project ID: CSS-VA-001
+Target: http://127.0.0.1:5001
+Assessment type: Authorized local API assessment
+
+TEST RESULTS
+
+1. Health endpoint
+   Request: GET /health
+   Result: HTTP 200 OK
+
+2. Valid numeric input
+   Input: {"value":25}
+   Result: HTTP 200 OK
+   Response: {"result":50}
+
+3. Text input
+   Input: {"value":"hello"}
+   Result: HTTP 400 BAD REQUEST
+
+4. Boolean input
+   Input: {"value":true}
+   Result: HTTP 400 BAD REQUEST
+
+5. Upper numeric boundary
+   Input: {"value":1000000}
+   Result: HTTP 200 OK
+
+6. Above upper boundary
+   Input: {"value":1000001}
+   Result: HTTP 400 BAD REQUEST
+
+7. Lower numeric boundary
+   Input: {"value":-1000000}
+   Result: HTTP 200 OK
+
+8. Below lower boundary
+   Input: {"value":-1000001}
+   Result: HTTP 400 BAD REQUEST
+
+9. NaN input
+   Input: {"value":NaN}
+   Result: HTTP 400 BAD REQUEST
+
+10. Infinity input
+    Input: {"value":Infinity}
+    Result: HTTP 400 BAD REQUEST
+
+ASSESSMENT NOTES
+
+All observed responses matched the API's expected validation behaviour.
+
+No destructive testing or denial-of-service testing was performed.
+
+Target remained restricted to localhost.
+
+END OF EVIDENCE
