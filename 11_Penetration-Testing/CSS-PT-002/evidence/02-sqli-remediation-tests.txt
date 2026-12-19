@@ -1,0 +1,41 @@
+CSS-PT-002 — SQL Injection Remediation Tests
+Date: 2026-12-19
+
+TEST 1: Valid login
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100     97 100     62 100     35    209    118                              0100     97 100     62 100     35    209    118                              0100     97 100     62 100     35    209    118                              0
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.14.7
+Date: Sat, 19 Dec 2026 06:42:38 GMT
+Content-Type: application/json
+Content-Length: 62
+Connection: close
+
+{"message":"Login successful","user_id":1,"username":"alice"}
+
+TEST 2: SQL injection authentication bypass attempt
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100     85 100     41 100     44   4774   5124                              0100     85 100     41 100     44   4673   5015                              0100     85 100     41 100     44   4478   4806                              0
+HTTP/1.1 401 UNAUTHORIZED
+Server: Werkzeug/3.1.9 Python/3.14.7
+Date: Sat, 19 Dec 2026 06:42:38 GMT
+Content-Type: application/json
+Content-Length: 41
+Connection: close
+
+{"error":"Invalid username or password"}
+
+TEST 3: Incorrect password
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100     78 100     41 100     37    240    217                              0100     78 100     41 100     37    240    217                              0100     78 100     41 100     37    240    217                              0
+HTTP/1.1 401 UNAUTHORIZED
+Server: Werkzeug/3.1.9 Python/3.14.7
+Date: Sat, 19 Dec 2026 06:42:39 GMT
+Content-Type: application/json
+Content-Length: 41
+Connection: close
+
+{"error":"Invalid username or password"}

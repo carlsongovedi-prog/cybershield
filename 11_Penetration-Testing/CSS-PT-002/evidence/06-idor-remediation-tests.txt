@@ -1,0 +1,29 @@
+CSS-PT-002 - IDOR Remediation Testing
+====================================
+
+Test 1: Alice accesses her own document
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    108 100    108   0      0  15406      0                              0100    108 100    108   0      0  14890      0                              0100    108 100    108   0      0  14746      0                              0
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.14.7
+Date: Sat, 19 Dec 2026 15:42:40 GMT
+Content-Type: application/json
+Content-Length: 108
+Connection: close
+
+{"content":"This document belongs to Alice.","document_id":1,"owner_id":1,"title":"Alice Private Document"}
+
+
+Test 2: Alice attempts to access Bob's document
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100     48 100     48   0      0  12695      0                              0100     48 100     48   0      0  12326      0                              0100     48 100     48   0      0  12118      0                              0
+HTTP/1.1 403 FORBIDDEN
+Server: Werkzeug/3.1.9 Python/3.14.7
+Date: Sat, 19 Dec 2026 15:42:40 GMT
+Content-Type: application/json
+Content-Length: 48
+Connection: close
+
+{"error":"Document not found or access denied"}

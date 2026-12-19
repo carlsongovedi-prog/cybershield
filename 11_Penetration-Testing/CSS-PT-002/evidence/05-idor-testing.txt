@@ -1,0 +1,29 @@
+CSS-PT-002 - IDOR Testing Evidence
+==================================
+
+Test 1: Request Alice's document
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    108 100    108   0      0  14232      0                              0100    108 100    108   0      0  13917      0                              0100    108 100    108   0      0  13662      0                              0
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.14.7
+Date: Sat, 19 Dec 2026 15:35:15 GMT
+Content-Type: application/json
+Content-Length: 108
+Connection: close
+
+{"content":"This document belongs to Alice.","document_id":1,"owner_id":1,"title":"Alice Private Document"}
+
+
+Test 2: Request Bob's document
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    104 100    104   0      0  19515      0                              0100    104 100    104   0      0  19082      0                              0100    104 100    104   0      0  18755      0                              0
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.14.7
+Date: Sat, 19 Dec 2026 15:35:15 GMT
+Content-Type: application/json
+Content-Length: 104
+Connection: close
+
+{"content":"This document belongs to Bob.","document_id":2,"owner_id":2,"title":"Bob Private Document"}

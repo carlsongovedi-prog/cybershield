@@ -1,0 +1,18 @@
+CSS-PT-002 - Session Management Baseline
+=======================================
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100     97 100     62 100     35    238    134                              0100     97 100     62 100     35    237    134                              0100     97 100     62 100     35    237    134                              0
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.14.7
+Date: Sat, 19 Dec 2026 17:33:08 GMT
+Content-Type: application/json
+Content-Length: 62
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: default-src 'self'; object-src 'none'; frame-ancestors 'self'; base-uri 'self'
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Connection: close
+
+{"message":"Login successful","user_id":1,"username":"alice"}

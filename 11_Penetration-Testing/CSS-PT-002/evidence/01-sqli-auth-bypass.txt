@@ -1,0 +1,11 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    106 100     62 100     44   5214   3700                              0100    106 100     62 100     44   5146   3652                              0100    106 100     62 100     44   5110   3627                              0
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.14.7
+Date: Sat, 19 Dec 2026 06:20:05 GMT
+Content-Type: application/json
+Content-Length: 62
+Connection: close
+
+{"message":"Login successful","user_id":1,"username":"alice"}

@@ -1,0 +1,22 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    264 100    264   0      0   1521      0                              0100    264 100    264   0      0   1520      0                              0100    264 100    264   0      0   1518      0                              0
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.14.7
+Date: Sat, 19 Dec 2026 14:53:27 GMT
+Content-Type: text/html
+Content-Length: 264
+Connection: close
+
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>CSS-PT-002 Secure Search</title>
+    </head>
+    <body>
+        <h1>Search Results</h1>
+        <p>You searched for: &lt;script&gt;alert(&#39;CSS-PT-002&#39;)&lt;/script&gt;</p>
+    </body>
+    </html>
+    
