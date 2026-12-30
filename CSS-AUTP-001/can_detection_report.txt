@@ -1,0 +1,21 @@
+CYBERSHIELD CAN INTRUSION DETECTION REPORT
+==================================================
+Report generated: 2026-12-30 09:41:30.105549
+
+Total CAN messages received: 4
+Approved CAN messages: 4
+Unknown CAN messages: 0
+High-frequency alerts: 0
+Payload anomalies: 1
+
+SECURITY EVENT DETAILS
+==================================================
+
+Event 1
+Type: UNEXPECTED CAN PAYLOAD
+CAN ID: 123
+Severity: HIGH
+Timestamp: 2026-12-30 09:40:55
+Expected Payload: DEADBEEF
+Observed Payload: AABBCCDD
+==================================================
